@@ -311,6 +311,8 @@ body.nav-open .mnav-ov{opacity:1;visibility:visible}
   /* hero: foto vertical a sangre, la cara arriba y el texto sobre el velo de abajo */
   .hero{height:100svh;min-height:0;align-items:flex-end}
   .hero-photo{width:100%;background-image:url(./img/hero-m.jpg);background-position:50% 0;transform-origin:50% 20%}
+  /* pantallas bajas: la foto sube (hasta 90px) para que el texto no le tape la cara; abajo queda el velo oscuro */
+  .hero-photo{top:calc(-1 * clamp(0px,(840px - 100svh) * .75,90px))}
   .hero-veil{background:
     linear-gradient(180deg,rgba(5,11,20,.5) 0,rgba(5,11,20,.1) 16%,rgba(5,11,20,.25) 34%,rgba(5,11,20,.82) 50%,rgba(5,11,20,.94) 66%,var(--ink) 100%),
     linear-gradient(205deg,transparent 40%,rgba(42,65,104,.16) 100%)}
@@ -354,10 +356,6 @@ body.nav-open .mnav-ov{opacity:1;visibility:visible}
   .ftr-brand .brand{align-items:center}
   .ftr-brand p{margin-inline:auto}
   .ftr-data li{justify-content:center}
-}
-@media (max-width:768px) and (max-height:700px){
-  .hero-sub{display:none}
-  .hero-h1{font-size:clamp(1.85rem,8.2vw,2.3rem)}
 }
 @media (max-width:380px){
   .btn{padding:0 1rem;letter-spacing:.1em}
