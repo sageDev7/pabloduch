@@ -1,0 +1,18 @@
+{
+  "sitio": "Dr. Pablo Roberto Duch · Abogado penalista",
+  "titulo_corto": "Dr. Pablo Roberto Duch",
+  "responsable": "el Dr. Pablo Roberto Duch, abogado",
+  "domicilio": "",
+  "email": "dr.pabloduch@gmail.com",
+  "telefono": "+54 9 11 7060-2271",
+  "persona": "yo",
+  "formulario": false,
+  "btn": "btn-blue",
+  "theme_color": "#050B14",
+  "terceros": [
+    "<b>Instagram</b> (Meta Platforms), que muestra los videos publicados dentro de la página y puede usar sus propias cookies.",
+    "<b>cdnjs</b> (Cloudflare), que sirve los íconos de redes sociales."
+  ],
+  "cookies": "El sitio no usa cookies propias de seguimiento ni herramientas de publicidad; los videos de Instagram integrados pueden usar las cookies de ese servicio.",
+  "css": {"fondo": "var(--ink)", "fondo_hero": "var(--ink-2)", "texto_hero": "#fff", "acento": "var(--blue-l)", "muted": "var(--text)", "titulos": "var(--head)"}
+}

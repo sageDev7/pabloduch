@@ -1,0 +1,28 @@
+<!DOCTYPE html><html><head><meta charset="utf-8">
+<!-- OG 1200×1200 con el concepto de la web: foto oscura a la derecha como el hero, glow azul, grano, ESCALINATA de 5 peldaños.
+     python render_png.py _scripts/og.html og.png --size 1200x1200 -->
+<link href="https://fonts.googleapis.com/css2?family=Domine:wght@700&family=Onest:wght@600&display=swap" rel="stylesheet">
+<style>
+html,body{margin:0;width:1200px;height:1200px;overflow:hidden}
+body{position:relative;background:#050B14;color:#fff;font-family:"Onest",sans-serif}
+.ph{position:absolute;top:0;right:0;bottom:0;width:760px;background:url(../img/hero-m.jpg) 50% 14%/cover no-repeat;filter:grayscale(.55) brightness(.58) contrast(1.1);-webkit-mask-image:linear-gradient(90deg,transparent 0%,#000 40%);mask-image:linear-gradient(90deg,transparent 0%,#000 40%)}
+.v{position:absolute;inset:0;background:
+  linear-gradient(90deg,#050B14 0%,#050B14 36%,rgba(5,11,20,.82) 48%,rgba(5,11,20,.25) 72%,rgba(5,11,20,.45) 100%),
+  linear-gradient(180deg,rgba(5,11,20,.55) 0%,transparent 30%,transparent 55%,#050B14 92%),
+  radial-gradient(ellipse 55% 45% at 72% 30%,rgba(42,65,104,.45),transparent 70%)}
+.g{position:absolute;inset:0;opacity:.12;mix-blend-mode:overlay;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+.tx{position:absolute;left:96px;top:50%;transform:translateY(-62%);width:560px}
+.ey{margin:0 0 34px;font-size:22px;letter-spacing:.34em;text-transform:uppercase;color:#A1B5D4}
+h1{margin:0;font:700 96px/1.02 "Domine",serif;letter-spacing:-.025em}
+.rule{width:72px;height:2px;margin:44px 0 30px;background:#A1B5D4}
+.tag{margin:0;font-size:22px;line-height:1.7;letter-spacing:.26em;text-transform:uppercase;color:#C9D2E0}
+/* escalinata: 5 peldaños que suben */
+.esc{position:absolute;left:96px;right:96px;bottom:96px;height:150px;display:grid;grid-template-columns:repeat(5,1fr)}
+.esc i{position:relative}
+.esc i::before{content:"";position:absolute;left:0;right:0;bottom:0;border-top:2px solid #A1B5D4;border-left:1px solid rgba(161,181,212,.35);background:linear-gradient(180deg,rgba(42,65,104,.45),rgba(42,65,104,.04))}
+.esc i:nth-child(1)::before{top:120px;border-left:0}.esc i:nth-child(2)::before{top:90px}.esc i:nth-child(3)::before{top:60px}.esc i:nth-child(4)::before{top:30px}.esc i:nth-child(5)::before{top:0}
+</style></head><body>
+<div class="ph"></div><div class="v"></div><div class="g"></div>
+<div class="tx"><p class="ey">Abogado penalista</p><h1>Pablo<br>Roberto<br>Duch</h1><div class="rule"></div><p class="tag">Provincia de Buenos Aires<br>CABA · Fuero federal</p></div>
+<div class="esc"><i></i><i></i><i></i><i></i><i></i></div>
+</body></html>
