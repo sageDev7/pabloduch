@@ -136,6 +136,11 @@ body.nav-open .mnav-ov{opacity:1;visibility:visible}
 .sobre-foto figcaption{position:absolute;left:-2rem;bottom:-2rem;z-index:2;display:flex;align-items:center;gap:1rem;max-width:300px;padding:1.2rem 1.4rem;background:var(--ink);border-top:2px solid var(--blue);box-shadow:0 24px 40px -24px rgba(0,0,0,.9)}
 .sobre-foto figcaption b{font-family:var(--head);font-weight:700;font-size:2.6rem;line-height:1;color:var(--blue-l)}
 .sobre-foto figcaption span{font-size:.78rem;line-height:1.4;color:var(--ice)}
+/* Sobre mí sin foto: título a la izquierda, texto con filete a la derecha */
+.sobre-sola{grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:5rem;align-items:center}
+.sobre-head .h2{margin:0}
+.sobre-sola .sobre-tx{padding-left:3.2rem;border-left:1px solid var(--line)}
+.sobre-sola .lead{font-size:1.12rem;line-height:1.75}
 .sobre-tx .h2{margin-bottom:1.6rem}
 .sobre-tx p+p{margin-top:1.1rem}
 .fueros{display:grid;grid-template-columns:repeat(3,1fr);margin-top:2.4rem}
@@ -258,6 +263,25 @@ body.nav-open .mnav-ov{opacity:1;visibility:visible}
 @keyframes rise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
 .reveal{opacity:0;transform:translateY(24px);transition:opacity .9s var(--ease),transform .9s var(--ease)}
 .reveal.in{opacity:1;transform:none}
+/* EBOOK: tapa armada en CSS con la escalinata del concepto */
+.ebook{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:5.5rem;align-items:center}
+.libro{justify-self:center;perspective:1400px;width:100%;max-width:320px}
+.libro-tapa{position:relative;aspect-ratio:3/4.2;display:flex;flex-direction:column;padding:2.2rem 1.8rem 1.8rem 2.4rem;background:radial-gradient(ellipse 90% 70% at 80% 0%,rgba(42,65,104,.55),transparent 70%),linear-gradient(160deg,var(--ink-3),var(--ink-0));border:1px solid rgba(161,181,212,.22);border-top:2px solid var(--blue-l);border-radius:2px 6px 6px 2px;transform:rotateY(-14deg);transform-origin:left center;box-shadow:24px 30px 60px -20px rgba(0,0,0,.9),inset 10px 0 0 rgba(0,0,0,.35),inset 11px 0 0 rgba(161,181,212,.12);transition:transform .6s var(--ease)}
+.libro:hover .libro-tapa{transform:rotateY(-6deg)}
+.libro-sup{font-size:.62rem;font-weight:700;letter-spacing:.3em;text-transform:uppercase;color:var(--blue-l)}
+.libro-tit{margin-top:1.1rem;font-family:"Domine",serif;font-size:1.65rem;line-height:1.15;color:#fff;text-wrap:balance}
+.libro-sub{margin-top:.9rem;font-size:.72rem;letter-spacing:.08em;color:var(--text)}
+.libro-esc{margin-top:auto;display:flex;align-items:flex-end;gap:5px;height:56px}
+.libro-esc i{flex:1;border-top:2px solid var(--blue-l);background:linear-gradient(180deg,rgba(42,65,104,.5),rgba(42,65,104,.05))}
+.libro-esc i:nth-child(1){height:25%}.libro-esc i:nth-child(2){height:50%}.libro-esc i:nth-child(3){height:75%}.libro-esc i:nth-child(4){height:100%}
+.libro-aut{margin-top:1.1rem;padding-top:.9rem;border-top:1px solid var(--line);font-size:.68rem;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--ice)}
+.ebook-tx .lead{margin:1.4rem 0 0;max-width:34rem}
+.ebook-list{margin:2rem 0 2.4rem;border-top:1px solid var(--line)}
+.ebook-list li{display:flex;gap:1rem;align-items:flex-start;padding:1rem 0;border-bottom:1px solid var(--line);color:var(--text)}
+.ebook-list i{font-size:1.25rem;color:var(--blue-l);margin-top:.1rem}
+.ebook-list b{color:#fff;font-weight:600}
+.ebook-ctas{display:flex;flex-wrap:wrap;gap:1rem}
+
 @media (prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
   *,*::before,*::after{animation:none!important;transition:none!important}
@@ -393,3 +417,8 @@ body.nav-open .mnav-ov{opacity:1;visibility:visible}
   .nf-ctas{flex-direction:column;align-items:center}
   .nf-ctas .btn{width:100%;max-width:300px}
 }
+
+@media (max-width:1024px){.ebook{grid-template-columns:1fr;gap:3.6rem}.libro{max-width:260px}}
+@media (max-width:768px){.ebook-tx{text-align:center}.ebook-tx .lead{margin-inline:auto}.ebook-list li{text-align:left}.ebook-ctas{flex-direction:column;align-items:center}.ebook-ctas .btn{width:100%;max-width:300px}.libro{max-width:230px}.libro-tapa{transform:rotateY(-10deg)}}
+@media (max-width:1024px){.sobre-sola{grid-template-columns:1fr;gap:2rem}.sobre-sola .sobre-tx{padding-left:0;border-left:0}}
+@media (max-width:768px){.sobre-head{text-align:center}}
